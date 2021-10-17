@@ -5,7 +5,6 @@
 
 
 |Integrante|% Dedicación|% Efectividad|Horas efectivas por Sprint|
-|---------|---------|---------|---------|
 |  :---:  |  :---:  |  :---:  |  :---:  |
 |Anderson Cáceres|100%|90%|14.4 horas|
 |Samir Nazzar|100%|90%|14.4 horas|
