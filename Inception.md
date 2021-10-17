@@ -4,7 +4,6 @@
 
 **8 horas por semana por cada integrante (16 horas por Sprint)**
 
-
 |Integrante|% Dedicación|% Efectividad|Horas efectivas por Sprint|
 |  :---:  |  :---:  |  :---:  |  :---:  |
 |Anderson Cáceres|100%|90%|14.4 horas|
@@ -13,6 +12,7 @@
 
 
 **Horas efectivas del equipo**: 43.2
+
 
 ## Sprint 1
 
