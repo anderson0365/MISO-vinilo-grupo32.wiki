@@ -1,7 +1,9 @@
 # Backlog
 ## Calculo de velocidad:
 * Sprint de 2 semanas
-* 8 horas por semana por cada integrante (16 horas por Sprint)<br/>
+* 8 horas por semana por cada integrante (16 horas por Sprint)
+
+
 |Integrante|% Dedicación|% Efectividad|Horas efectivas por Sprint|
 |---------|---------|---------|---------|
 |  :---:  |  :---:  |  :---:  |  :---:  |
