@@ -15,4 +15,11 @@
 ## Acuerdos
 1. Todos los integrantes del grupo deberán estar presentes en las reuniones planteadas.
 2. Si un integrante no puede estar presente en la reunión, deberá informar a los otros integrantes del grupo sobre su ausencia, a mas tardar, una hora antes de que la reunión inicie. La reunión se deberá de reprogramar en un horario donde todos puedan asistir.
-3. Ser puntuales a la hora de las reuniones.
+3. Ser puntuales para llegar al inicio de las reuniones.
+4. Todos los integrantes deberán actualizar los estados de las actividades que les fueron asignadas, en el tablero del proyecto, acorde al avance en el que estas se encuentren.
+5. Si un integrante del grupo tiene algún inconveniente que impida que desarrolle alguna de las tareas que le fueron asignadas, deberá notificarlo al resto de los integrantes tan pronto como le sea posible.
+## Canales de comunicación
+* Grupo en Slack.
+* Correo Uniandes.
+* Grupo en Microsoft Teams.
+
