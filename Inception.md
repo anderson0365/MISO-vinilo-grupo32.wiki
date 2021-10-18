@@ -6,7 +6,7 @@
 | [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan |
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan |
 | [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |
-| HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
+| [HU08](HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
 
 ## Calculo de velocidad:
 
