@@ -2,7 +2,7 @@
 | Identificador          | Nombre       | Descripción     |
 |------------------------|--------------|-----------------|
 | [HU01](HU01) | Consultar catálogos de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
-| HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el |
+| [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el |
 | [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan |
 | HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan |
 | HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |
