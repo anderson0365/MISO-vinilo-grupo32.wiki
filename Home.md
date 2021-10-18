@@ -15,4 +15,4 @@
 ## Acuerdos
 1. Todos los integrantes del grupo deberán estar presentes en las reuniones planteadas.
 2. Si un integrante no puede estar presente en la reunión, deberá informar a los otros integrantes del grupo sobre su ausencia, a mas tardar, una hora antes de que la reunión inicie. La reunión se deberá de reprogramar en un horario donde todos puedan asistir.
-3. Ser puntuales para llegar al inicio de las reuniones.
+3. Ser puntuales a la hora de las reuniones.
