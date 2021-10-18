@@ -6,3 +6,8 @@
 |Anderson Cáceres|al.caceres@uniandes.edu.co|
 |Jael Rivera|ja.riverao1@uniandes.edu.co|
 |Samir Nazzar|s.nazzar@uniandes.edu.co|
+
+## Reuniones
+
+* Reunion de planeación de la semana: Lunes de 7:00 pm a 8:00 pm 
+* Reunion de control de lo desarrollado en la semana: Sábado de 5:00 pm a 6:00 pm
