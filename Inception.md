@@ -20,8 +20,7 @@
 
 ## Sprint 3
 
-# Diseño
-## UX
-## UI
+# Diseño UX/UI
+
 # Retrospectiva
 # Reuniones de Sprint
