@@ -9,19 +9,46 @@
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
 
 ## Calculo de velocidad:
-**Sprint de 2 semanas**
 
-**8 horas por semana por cada integrante (16 horas por Sprint)**
+[Documento calculo de velocidad](https://uniandes.sharepoint.com/:x:/s/IngenieradeSoftwareparaAplicacionesMviles/EaWIPVbdN4dGr_OCSa7k6IYBxn52epnalz03bN_go10axg?e=rcWnFq)
 
-|Integrante|% Dedicación|% Efectividad|Horas efectivas por Sprint|
-|  :---:  |  :---:  |  :---:  |  :---:  |
-|Anderson Cáceres|100%|90%|14.4 horas|
-|Samir Nazzar|100%|90%|14.4 horas|
-|Jael Rivera|100%|90%|14.4 horas|
+|Historia de Usuario Base| | |
+|:----|:----|:----|
+|ID|HU02| |
+|Titulo|Consultar la información detallada de un álbum| |
+|Descripción|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él| |
+|Puntos de Historia de Usuario asignados a la historia|3| |
+|Sumatoria de Horas|12.5| |
+| | | |
+|Actividades| | |
+|ID|Descripción|Estimación de Horas|
+|1|Front-end: Detalle de álbum|2|
+|2|Front-end: Lista canciones|1.5|
+|3|Servicio de consulta a back-end - detalle de álbum|1.5|
+|4|Servicio de consulta a back-end - lista de canciones|1.5|
+|5|Pruebas unitarias - detalle de álbum|1|
+|6|Pruebas unitarias - lista de canciones|1|
+|7|Pruebas e2e|3|
+|8|Peer review|0.5|
+|10|Documentación|0.5|
 
 
-**Horas efectivas del equipo**: 43.2
-
+|Detalle de Velocidad del Sprint Equipo| | |
+|:----|:----|:----|
+|Equipo| | |
+|Nº Horas por Semana|7.2| |
+|Nº Semanas|2| |
+|Nº de Desarrolladores|3| |
+|Tareas transversales al proyecto|El detalle de las historias de usuario, incluyendo la descripción, los criterios de aceptación y los mockups.|5|
+| |Daily|3|
+| |Refinement|3|
+| |Planeación|0.75|
+| |Review|1.5|
+| |Retrospective|1.5|
+| | | |
+| | | |
+|Total Horas Asignadas para el Sprint|28.45| |
+|Velocidad del Sprint|6| |
 
 ## Sprint 1
 
