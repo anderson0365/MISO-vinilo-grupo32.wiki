@@ -69,18 +69,18 @@ Link de MockUp Interactivo: https://marvelapp.com/prototype/15je46ee
 # Reuniones de Sprint
 
 ## Reunión lunes 18 de octubre de 2021:
-Participantes:<br>
-* Anderson Cáceres Padilla<br>
-* Samir Nazzar<br>
-Temas tratados en la reunión:<br>
+### Participantes:
+* Anderson Cáceres Padilla
+* Samir Nazzar
+### Temas tratados en la reunión:
 * De discute sobre los faltantes en la entrega de la semana anterior y la delegación de responsabilidades para atenderlos.<br>
 * Se habla sobre el compromiso en la semana para estudiar los temas referentes a las actividades necesarias para garantizar un buen desarrollo del proyecto (manejo de lenguaje Kotlin, pruebas unitarias y pruebas de Integración con Android)<br>
 * Se discute sobre el setup del entorno local para desarrollar el código (configuración de Android Studio y dispositivo de simulación).<br>
 
 ## Reunión sábado 23 de octubre de 2021:
-Participantes:<br>
-* Anderson Cáceres Padilla<br>
-* Samir Nazzar<br>
-Temas tratados en la reunión:<br>
+### Participantes:
+* Anderson Cáceres Padilla
+* Samir Nazzar
+### Temas tratados en la reunión:
 * Se habla sobre la retroalimentación de los tutores, respecto al trabajo entregado al comienzo de la semana.<br>
 * Se aclaran dudas respecto al estudio del contenido de la semana en Coursera.
