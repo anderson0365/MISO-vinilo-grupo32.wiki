@@ -52,9 +52,15 @@
 
 ## Sprint 1
 
+Para este Sprint se platena desarrollar las HU01 y HU02.
+
 ## Sprint 2
 
+Para este Sprint se platena desarrollar las HU03 y HU04.
+
 ## Sprint 3
+
+Para este Sprint se platena desarrollar las HU07 y HU08.
 
 # Diseño UX/UI
 ![UX_UI](https://user-images.githubusercontent.com/78182559/138612432-1d701660-87ec-4bb0-a7c8-d9102aba9a61.jpg)
