@@ -56,11 +56,11 @@ Para este Sprint se platena desarrollar las [HU01](https://github.com/anderson03
 
 ## Sprint 2
 
-Para este Sprint se platena desarrollar las [HU03](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU03) y [HU04](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU04)
+Para este Sprint se platena desarrollar las [HU03](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU03) y [HU04](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU04).
 
 ## Sprint 3
 
-Para este Sprint se platena desarrollar las [HU07](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU07) y [HU08](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU08)
+Para este Sprint se platena desarrollar las [HU07](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU07) y [HU08](https://github.com/anderson0365/MISO-vinilo-grupo32/wiki/HU08).
 
 # Diseño UX/UI
 ![UX_UI](https://user-images.githubusercontent.com/78182559/138612432-1d701660-87ec-4bb0-a7c8-d9102aba9a61.jpg)
