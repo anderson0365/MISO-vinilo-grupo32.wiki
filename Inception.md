@@ -10,7 +10,7 @@
 
 ## Calculo de velocidad:
 
-[Documento calculo de velocidad](https://uniandes.sharepoint.com/:x:/s/IngenieradeSoftwareparaAplicacionesMviles/EaWIPVbdN4dGr_OCSa7k6IYBxn52epnalz03bN_go10axg?e=rcWnFq)
+Entre las historias disponibles para desarrollar en los sprints, se selecciona la una HU que el grupo considera de dificultad media y se le asignan 3PHU. La historia base seleccionada es la HU02. Para la definir de los tiempos en las actividades se ha usado planing pocket. Las historias que se consideran con un grado de dificultad recibirán una mayor cantidad de PHU, y las de menor dificultad menos PHU. En los detalles de las HU se muestra cuantos PHU se asignaron a cada una de las HU teniendo como base la HU02. 
 
 |Historia de Usuario Base| | |
 |:----|:----|:----|
