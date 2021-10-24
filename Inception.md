@@ -57,7 +57,7 @@
 ## Sprint 3
 
 # Diseño UX/UI
-![MockUp](https://user-images.githubusercontent.com/78182559/137663227-e0f4e584-4dde-45d3-b4b4-dda2c5f55f25.jpg)
+![UX_UI](https://user-images.githubusercontent.com/78182559/138612432-1d701660-87ec-4bb0-a7c8-d9102aba9a61.jpg)
 Link de MockUp Interactivo: https://marvelapp.com/prototype/15je46ee
 # Retrospectiva
 # Reuniones de Sprint
