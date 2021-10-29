@@ -66,8 +66,8 @@ Para este Sprint se platena desarrollar las [HU07](https://github.com/anderson03
 ![UX_UI](https://user-images.githubusercontent.com/78182559/138612432-1d701660-87ec-4bb0-a7c8-d9102aba9a61.jpg)
 Link de MockUp Interactivo: https://marvelapp.com/prototype/15je46ee
 # Retrospectiva
+![Retrospectiva](https://user-images.githubusercontent.com/78182559/139356339-e171e1c7-df52-4dce-9c55-830de78c1d15.png)
 # Reuniones de Sprint
-
 ## Reunión lunes 18 de octubre de 2021:
 ### Participantes:
 * Anderson Cáceres Padilla
@@ -76,7 +76,6 @@ Link de MockUp Interactivo: https://marvelapp.com/prototype/15je46ee
 * De discute sobre los faltantes en la entrega de la semana anterior y la delegación de responsabilidades para atenderlos.<br>
 * Se habla sobre el compromiso en la semana para estudiar los temas referentes a las actividades necesarias para garantizar un buen desarrollo del proyecto (manejo de lenguaje Kotlin, pruebas unitarias y pruebas de Integración con Android)<br>
 * Se discute sobre el setup del entorno local para desarrollar el código (configuración de Android Studio y dispositivo de simulación).<br>
-
 ## Reunión sábado 23 de octubre de 2021:
 ### Participantes:
 * Anderson Cáceres Padilla
