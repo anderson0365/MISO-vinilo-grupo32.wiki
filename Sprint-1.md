@@ -8,7 +8,7 @@
 * Avance de tutoriales de Android Studio.
 * Planteamiento de metodologia de comunicacion mas eficiente.
 * Retrospectiva de iteración Inception.
-* Compromisos:
+#### Compromisos:
  - Reunion de planeacion de estrategia de pruebas: Sábado 30 de octubre 2021 9:00am - 10:00am. (Responsable: Anderson Cáceres, Samir Nazzar)
  - Desplegar codigo inicial de la aplicación y creacion de las ramas Git-Flow. (Responsable: Anderson Cáceres)
  - Diseño arquitectonico elaborado para el Sabado 30 de octubre 2021, previo a la reunion. (Responsable: Samir Nazzar)
