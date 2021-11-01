@@ -4,7 +4,6 @@
 |Nombre|Correo|
 |------|------|
 |Anderson Cáceres|al.caceres@uniandes.edu.co|
-|Jael Rivera|ja.riverao1@uniandes.edu.co|
 |Samir Nazzar|s.nazzar@uniandes.edu.co|
 
 ## Reuniones
