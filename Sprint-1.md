@@ -1,4 +1,6 @@
 # Documentacion de Sprint
+## Arquitectura de App
+![ArquitecturaApp](https://user-images.githubusercontent.com/78182559/139608988-625b3c68-213a-4195-bc9b-c6baea7dfed0.png)
 # Reuniones
 ## Reunion semana 1:
 ### Participantes:
