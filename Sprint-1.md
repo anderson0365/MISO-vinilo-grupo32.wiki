@@ -1,6 +1,15 @@
 # Documentacion de Sprint
 ## Arquitectura de App
-![ArquitecturaApp](https://user-images.githubusercontent.com/78182559/139608988-625b3c68-213a-4195-bc9b-c6baea7dfed0.png)
+### Diagrama de Contexto
+![ArquitecturaApp-Diagrama Contexto](https://user-images.githubusercontent.com/78182559/140677977-160cbdbb-0fba-4bde-8510-6ced43d82cf8.png)
+### Diagrama de Despliegue
+![ArquitecturaApp-Diagrama de Despliegue](https://user-images.githubusercontent.com/78182559/140677979-d80d5f2a-3373-4254-b68a-e5e842bf477b.png)
+### Diagrama de Paquetes
+![ArquitecturaApp-Diagrama de Paquetes](https://user-images.githubusercontent.com/78182559/140677980-257907b7-24a6-43bb-997a-904a3839c5e4.png)
+### Modelo de GUI
+![ArquitecturaApp-Modelo de GUI](https://user-images.githubusercontent.com/78182559/140677982-d1b06783-a615-489c-9bb0-56d83744d5a1.png)
+### Diagrama de Componentes
+![ArquitecturaApp-Diagrama Componentes](https://user-images.githubusercontent.com/78182559/140677983-1907ef87-34a2-4b4d-9bdd-c382774b2c4a.png)
 # Reuniones
 ## Reunion semana 1:
 ### Participantes:
