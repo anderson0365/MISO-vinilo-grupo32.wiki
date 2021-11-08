@@ -2,7 +2,7 @@
 
 ## Consideraciones a tener en cuenta en desarrollo y finalizacion del sprint
 
-Debido a problemas personales, el integrante de Grupo Samir Nazzar no pudo desarrollar a tiempo la parte del trabajo que le correspondia (actividades correspondientes a HU01), por lo que la versión 1 de la aplicacion vinilos solo contendra el desarrollo asociado a la HU02. 
+Debido a problemas personales, el integrante de grupo Samir Nazzar no pudo desarrollar a tiempo la parte del trabajo que le correspondia (actividades correspondientes a HU01), por lo que la versión 1 de la aplicacion vinilos solo contendra el desarrollo asociado a la HU02. 
 
 ## APK de Version 1 de apliación:
 El apk lo podrán encontran en el siguiente link: https://github.com/anderson0365/MISO-vinilo-grupo32/tree/main/APK/Version1
@@ -35,3 +35,12 @@ Link: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_
  - Desplegar codigo inicial de la aplicación y creacion de las ramas Git-Flow. (Responsable: Anderson Cáceres)
  - Diseño arquitectonico elaborado para el Sabado 30 de octubre 2021, previo a la reunion. (Responsable: Samir Nazzar)
  - Terminar tutoriales de la semana 2 a mas tardar el Sabado 30 de octubre 2021. (Responsable: Samir Nazzar, Anderson Cáceres)
+## Reunion semana 2:
+### Participantes:
+* Anderson Cáceres Padilla
+* Samir Nazzar
+### Temas tratados en la reunión:
+* Avance de tutoriales de Android Studio (Semana 4).
+* Dudas e inquietudes respecto al desarrollo de las HU01 y HU02
+#### Compromisos:
+ - Desarrollo de HU01 y HU02, a mas tardar el día Sábado 6 de Noviembre de 2021, a las 4:00 pm.
