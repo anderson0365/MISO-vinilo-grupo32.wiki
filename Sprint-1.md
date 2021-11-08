@@ -10,6 +10,10 @@
 ![ArquitecturaApp-Modelo de GUI](https://user-images.githubusercontent.com/78182559/140677982-d1b06783-a615-489c-9bb0-56d83744d5a1.png)
 ### Diagrama de Componentes
 ![ArquitecturaApp-Diagrama Componentes](https://user-images.githubusercontent.com/78182559/140677983-1907ef87-34a2-4b4d-9bdd-c382774b2c4a.png)
+# Estrategia de pruebas de Sprint
+Se requiere una cuenta de uniandes para poder acceder al archivo.
+
+Link: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EZOoallkMYpIts8j_FqikHoBCM3kHjokEvzOgCK6N5Pvbw?e=DGm178
 # Reuniones
 ## Reunion semana 1:
 ### Participantes:
