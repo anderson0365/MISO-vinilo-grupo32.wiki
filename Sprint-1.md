@@ -1,4 +1,11 @@
 # Documentacion de Sprint
+
+## Consideraciones a tener en cuenta en desarrollo y finalizacion del sprint
+
+Debido a problemas personales, el integrante de Grupo Samir Nazzar no pudo desarrollar a tiempo la parte del trabajo que le correspondia (actividades correspondientes a HU01), por lo que la versión 1 de la aplicacion vinilos solo contendra el desarrollo asociado a la HU02. 
+
+## APK de Version 1 de apliación:
+El apk lo podrán encontran en el siguiente link: https://github.com/anderson0365/MISO-vinilo-grupo32/tree/main/APK/Version1
 ## Arquitectura de App
 ### Diagrama de Contexto
 ![ArquitecturaApp-Diagrama Contexto](https://user-images.githubusercontent.com/78182559/140677977-160cbdbb-0fba-4bde-8510-6ced43d82cf8.png)
