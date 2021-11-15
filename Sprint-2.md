@@ -1,4 +1,6 @@
 Documentacion de Sprint 2
+# Burndown Chart Sprint 1
+![image](https://user-images.githubusercontent.com/78182559/141707378-0b1de08e-df28-48f6-bb61-883241aca3f6.png)
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
