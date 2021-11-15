@@ -56,3 +56,5 @@ En general las pruebas de la aplicación fueron satisfactorias, con el inconveni
 * Dudas e inquietudes respecto al desarrollo de las HU01 y HU02
 #### Compromisos:
  - Desarrollo de HU01 y HU02, a mas tardar el día Sábado 6 de Noviembre de 2021, a las 4:00 pm.
+# Retrospectiva
+![image](https://user-images.githubusercontent.com/78182559/141706147-f89155e1-5ac2-431b-8601-d22a60de8006.png)
