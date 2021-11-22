@@ -48,6 +48,23 @@ En cuanto al consume de  red, este en general es bastante bajo, y se logra visua
 ### Perfilamiento posterior a micro optimizaciones
 Los cambios sobre la aplicacion relamente no fueron muy apreciables en cuanto al rendimiento, por lo que no se logra visualizar en las metricas de Android Studio un cambio apreciable en el comportamiento en genral de la CPU, Memoria RAM y Red.
 
+# Pruebas
+El documento correspondiente a la estrategia de prueba usada lo podrá encontrar aca: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EXti0RgJjA5BrR7tKjSto9gBTZk4Zu0av6QCTdl1-Swbjg?e=USBj3s
+## Pruebas manuales
+Link: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EfqUvdJL_QtHts4s89r-7DEB8YUUU06wVThoFIyCcNiFLw?e=NQWIH6
+## Pruebas de reconocimiento aleatorias
+Link: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/Ef5wimm4B1JGjIzX63pisl0BI3JGbvilCoP0Ob3ZAMOpSg?e=qGZn4D
+## Pruebas de reconocimiento sistemáticas con Robot:
+### Grafo generado de exploracion sistemática
+![Robot-Exploracion Sistemática](https://user-images.githubusercontent.com/78182559/142786854-fdfb8bbc-2887-472f-8fff-3bb9137704b8.png)
+### Grafico de rendimiento arrojado
+![Robot-Rendimiento](https://user-images.githubusercontent.com/78182559/142786907-6e3557fc-b980-4702-8db7-9db939d20c4f.png)
+### Recomendaciones de Accesibilidad
+![Robot-Accesibilidad](https://user-images.githubusercontent.com/78182559/142786946-b4c22298-48d1-4195-99aa-7ed59079c4d0.png)
+## Pruebas e2e con Espresso
+Las pruebas correspondientes a lo desarrollado en este sprint lo encontrará en la ultima version del codigo, las cuales podra ejecutar en Android Studio.
+## Conclusiones de estrategia de pruebas aplicada 
+Las pruebas tenían como objetivo validar que el funcionamiento esperado de la aplicación fuera acorde a lo propuesto y que los flujos entre las actividades fueran los correctos, lo cual se logró satisfactoriamente. No se generó reporte de incidencia alguna.
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
@@ -59,3 +76,13 @@ Los cambios sobre la aplicacion relamente no fueron muy apreciables en cuanto al
 ### Compromisos
 * Estudiar y resolver inquietudes relacionadas con el contenido de la semana.
 * Atender los comentarios de los tutores una vez publiquen la nota y su respectiva retroalimentacion.
+## Reunion de semana 2
+### Participantes
+* Anderson Cáceres Padilla
+### Temas tratados
+* Atencion a comentarios de tutores
+* Inquietudes respecto a la entrega del sprint
+* Faltantes en entrega de Sprint 2
+* Desarrollo de HU03
+### Compromisos
+* Terminar faltantes de Sprint 2 antes de la fecha límite.
