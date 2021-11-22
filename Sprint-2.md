@@ -23,8 +23,16 @@ El Android Lint mencionaba algunas sugerencias de performance que no podían ser
 La siguiente imagen muestra los recursos eliminados de la aplicacion
 ![1-Performance-Unused resources](https://user-images.githubusercontent.com/78182559/142784720-9c32a528-cb67-4303-84e5-2974ccec6ce0.png)
 ### Otras micro optimizaciones implementadas en la aplicacion
-***Optimizacion de Seguridad (Android Manifest)***
+***Optimización de Seguridad (Android Manifest)***
 ![2-Security-android backup content](https://user-images.githubusercontent.com/78182559/142784786-67981c98-5358-4bba-820a-a8644e5941b0.png)
+***Metodo no nesesario***
+![3-Security-metodo inesesario](https://user-images.githubusercontent.com/78182559/142784818-6bdf5477-b4ba-465f-8927-14b2f941c8c7.png)
+***Propiedad no nesesaria***
+![4-Security-porpiedad inesesaria](https://user-images.githubusercontent.com/78182559/142784889-a16f33d4-f050-4800-b45c-bf3456abc78c.png)
+***Clase no utilizada***
+![5 - Clase no usada](https://user-images.githubusercontent.com/78182559/142784899-b4e0223c-3ec6-49b0-88ca-555daecfb400.png)
+
+Tambien se eliminaron algunos imports no utilizados por las clases.
 
 # Reuniones
 ## Reunion de semana 1
