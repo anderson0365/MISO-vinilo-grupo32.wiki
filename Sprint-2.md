@@ -39,6 +39,15 @@ Los siguientes perfilamientos fueron hechos previos a la aplicacion de las micro
 * Simulador Nexus API 19 : https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EWTxt0V3SFBElw_vJ2JKH1sBfyQcIcOyTk07OXI-p_hC9w?e=KQgsCF
 * Simulador Pixel API 22 : https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EZwuUfaehYlMmhDFWOmkjqYBgGVMDRS9l188J99-ZO4WKg?e=lvdobd
 * Simulador Pixel 3a XL API 30: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EfQxTuaGx1FIvId--6MliUQBCNd2XfhvVpG2DpTYt1cmlA?e=AXSD9j
+### Conclusiones de perfilamiento
+
+En cuanto al consumo de CPU, se puede visualizar, que los picos de consumo son los normales. Solo se efectúan cuando hay una interacción del usuario con las actividades y los frames, lo cual genera que se carguen nuevas actividades o datos en la aplicación. SE puede apreciar también que estos picos dependen del tipo de dispositivo simulador.
+En cuanto al consumo de Memoria RAM, se ve una grafica bastante estable. El consumo no es muy elevado (normalmente se encuentra por debajo de los 60 MB) y además no se detecta perdida de memoria o picos esporádicos muy altos. El consumo usualmente se eleva cuando hay transiciones entre actividades, lo cual es normal en las aplicaciones.
+En cuanto al consume de  red, este en general es bastante bajo, y se logra visualizar como la programación de la cache en memoria RAM ayuda a que no se repitan múltiples consultas a la red mientras la a aplicación se encuentre en ejecución y allá consultado recientemente los mismos datos.
+
+### Perfilamiento posterior a micro optimizaciones
+Los cambios sobre la aplicacion relamente no fueron muy apreciables en cuanto al rendimiento, por lo que no se logra visualizar en las metricas de Android Studio un cambio apreciable en el comportamiento en genral de la CPU, Memoria RAM y Red.
+
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
