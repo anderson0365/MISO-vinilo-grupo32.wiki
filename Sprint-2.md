@@ -1,9 +1,11 @@
 Documentacion de Sprint 2
 # Consideraciones a tener en cuenta sobre Sprint
-El unico integrante del grupo que trabajo en este Sprint fue Anderson Cáceres Padilla.
+El unico integrante del grupo que trabajo en este Sprint fue Anderson Cáceres Padilla. Se agrego al código la HU03.
 # Burndown Chart Sprint 1
 ![image](https://user-images.githubusercontent.com/78182559/141707378-0b1de08e-df28-48f6-bb61-883241aca3f6.png)
+
 Debido a que solo se logro completar  satisfactoriamente una HU de 3 PHU en el Sprint 1, la nueva velocidad neta del Sprint será de 3 PHU.
+
 # Arquitectura (Actualizada)
 ## Diagrama de ontexto
 ![ArquitecturaApp-Diagrama Contexto](https://user-images.githubusercontent.com/78182559/142505713-7f6ce400-b3ed-415d-9b70-246a4e8533b4.png)
