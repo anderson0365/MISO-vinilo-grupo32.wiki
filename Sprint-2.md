@@ -34,6 +34,11 @@ La siguiente imagen muestra los recursos eliminados de la aplicacion
 
 Tambien se eliminaron algunos imports no utilizados por las clases.
 
+# Perfilamientos
+Los siguientes perfilamientos fueron hechos previos a la aplicacion de las micro optimizaciones
+* Simulador Nexus API 19 : https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EWTxt0V3SFBElw_vJ2JKH1sBfyQcIcOyTk07OXI-p_hC9w?e=KQgsCF
+* Simulador Pixel API 22 : https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EZwuUfaehYlMmhDFWOmkjqYBgGVMDRS9l188J99-ZO4WKg?e=lvdobd
+* Simulador Pixel 3a XL API 30: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EfQxTuaGx1FIvId--6MliUQBCNd2XfhvVpG2DpTYt1cmlA?e=AXSD9j
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
