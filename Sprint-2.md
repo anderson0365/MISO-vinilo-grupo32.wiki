@@ -3,7 +3,8 @@ Documentacion de Sprint 2
 El unico integrante del grupo que trabajo en este Sprint fue Anderson Cáceres Padilla. Se agrego al código la HU03.
 # Burndown Chart Sprint 1
 ![image](https://user-images.githubusercontent.com/78182559/141707378-0b1de08e-df28-48f6-bb61-883241aca3f6.png)
-
+# APK de Sprint 2
+El APK de la primera versión (VinilosAPP_v2.apk) de la aplicacion lo podrá encontrar en la ruta https://github.com/anderson0365/MISO-vinilo-grupo32/tree/main/APK/Version2
 Debido a que solo se logro completar  satisfactoriamente una HU de 3 PHU en el Sprint 1, la nueva velocidad neta del Sprint será de 3 PHU.
 
 # Arquitectura (Actualizada)
