@@ -1,6 +1,6 @@
 Documentacion de Sprint 2
 # Consideraciones a tener en cuenta sobre Sprint
-Por ahora y hasta que se notifique de lo contrario, el unico integrante del equipo trabajando en este Sprint es Anderson Cáceres Padilla.
+El unico integrante del grupo que trabajo en este Sprint fue Anderson Cáceres Padilla.
 # Burndown Chart Sprint 1
 ![image](https://user-images.githubusercontent.com/78182559/141707378-0b1de08e-df28-48f6-bb61-883241aca3f6.png)
 Debido a que solo se logro completar  satisfactoriamente una HU de 3 PHU en el Sprint 1, la nueva velocidad neta del Sprint será de 3 PHU.
@@ -15,6 +15,17 @@ Debido a que solo se logro completar  satisfactoriamente una HU de 3 PHU en el S
 ![ArquitecturaApp-Diagrama de Paquetes](https://user-images.githubusercontent.com/78182559/142505708-40f71ac3-d1fe-478a-88c7-84188902fbfe.png)
 ## Modelo de GUI
 ![ArquitecturaApp-Modelo de GUI](https://user-images.githubusercontent.com/78182559/142505709-02ee22d9-7401-4e60-8799-0af0c1e3bedd.png)
+# Micro optimizaciones
+Las siguientes optimizaciones fueron sugerencias arrojadas por Android Lint y aplicadas en el desarrollo de la aplicación:
+## Performance
+El Android Lint mencionaba algunas sugerencias de performance que no podían ser acatadas debio al impacto que tenia su cambio. En general, solo se eliminaron recursos no utilizados.
+### Recursos no utilizados
+La siguiente imagen muestra los recursos eliminados de la aplicacion
+![1-Performance-Unused resources](https://user-images.githubusercontent.com/78182559/142784720-9c32a528-cb67-4303-84e5-2974ccec6ce0.png)
+### Otras micro optimizaciones implementadas en la aplicacion
+***Optimizacion de Seguridad (Android Manifest)***
+![2-Security-android backup content](https://user-images.githubusercontent.com/78182559/142784786-67981c98-5358-4bba-820a-a8644e5941b0.png)
+
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
