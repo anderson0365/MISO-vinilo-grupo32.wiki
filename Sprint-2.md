@@ -89,3 +89,5 @@ Las pruebas tenían como objetivo validar que el funcionamiento esperado de la a
 * Desarrollo de HU03
 ### Compromisos
 * Terminar faltantes de Sprint 2 antes de la fecha límite.
+# Retrospectiva
+![image](https://user-images.githubusercontent.com/78182559/143790346-600ec96d-9d96-457e-9b47-246143f3d501.png)
