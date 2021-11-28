@@ -2,6 +2,7 @@
 Dado a que solo queda un integrante del equipo, las actividades del tablero kamban se han reestructurado para que solo muestre las actividades que se desarrollaran durante este Sprint y las actividades desarrolladas por Anderson Cáceres en los Sprint anteriores. El trabajo restante solo se desarrollará con las historias de usuario culminadas hasta el sprint 2.
 # Burndown Chart Sprint 2
 ![image](https://user-images.githubusercontent.com/78182559/143790120-857ce083-0f0d-493c-9608-3168583af3fa.png)
+
 Durante el Sprint 2 se desarollo la HU03, la cual tenia 2 PHU, por lo que la velocidad se mantiene en 2 PHU.
 # Reuniones
 ## Reunion de semana 1
