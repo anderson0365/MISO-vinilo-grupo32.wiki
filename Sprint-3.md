@@ -22,6 +22,15 @@ La aplicación emplea corrutinas en los adaptadores de servicio que consulta en 
 ## Caching de datos
 Se aprovecha el hecho de que los datos en el backend no varían con mucha frecuencia. Se emplea una LruCache para almacenar las consultas a los álbumes más recientes, de tal forma de que si vuelven a ser a consultados por el usuario activo en la aplicación, se extraigan de la cache, incrementando el tiempo de respuesta de la aplicación.
 ![image](https://user-images.githubusercontent.com/78182559/144778955-2fe73986-6d2b-46ba-be13-9ea225ca86c2.png)
+
+El caching para lamacenar informacion de las imagenes descargadas, tambien se configura en la librería de Glide, lo cual reduce los tiempos de carga de la aplicación para la misma imagen, en caso de requerirse nuevamente.
+![image](https://user-images.githubusercontent.com/78182559/144779415-b228a77a-e857-4237-a2c2-2cc3ffaf43e1.png)
+
+# Buenas practicas para consumo de memoria
+Se conidera que emplear la LruCache para lamacenar los 3 últimos albumes consultados, como se menciona en el apartado anterior, como una buena practica que favorece al ahorro de memoria. Es una cantidad bastante pequeña de albumes en memoria y si el usuario consulta nuevos albumes, se eliminaran de la caché automáticamente los mas antiguos, evitnado la perdida desbordad de memoria.
+
+También es una buena práctica para el consumo de memoria el empleo de ciclos que no son costoso en los métodos usados en el adaptador de servicio. Fíjese como se utilizan ciclos sencillos, con control de iteración mediante variables simples de tipo entero, y no se emplean ciclos con iteradores a base de objetos que suelen consumir más recursos
+![image](https://user-images.githubusercontent.com/78182559/144780167-ed4e1c27-4e54-4dc6-936b-4f30714352ee.png)
 # Pruebas
 Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EWCp-5BVU-9Ah92XoUuXgL8B01aaLB9ZkUqR1uB1nWL_1A?e=1M2V87
 ## Prueba manual - Accessibility Scanner
