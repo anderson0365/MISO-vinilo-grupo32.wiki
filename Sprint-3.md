@@ -5,7 +5,18 @@ Dado a que solo queda un integrante del equipo, las actividades del tablero kamb
 
 Durante el Sprint 2 se desarollo la HU03, la cual tenia 2 PHU, por lo que la velocidad se mantiene en 2 PHU.
 # Arquitectura
-<<Pendiente>>
+## Diagrama de Clases
+
+## Diagrama de Contexto
+![ArquitecturaApp-Diagrama Contexto](https://user-images.githubusercontent.com/78182559/142505713-7f6ce400-b3ed-415d-9b70-246a4e8533b4.png)
+## Diagrama de Componentes
+![ArquitecturaApp-Diagrama Componentes](https://user-images.githubusercontent.com/78182559/142505712-db55d1f2-342e-40d8-a136-f1ef5712b707.png)
+## Diagrama de Despligue
+![ArquitecturaApp-Diagrama de Despliegue](https://user-images.githubusercontent.com/78182559/142505706-cbf6cdf4-6735-44cb-9fec-2b358d820f45.png)
+## Diagrama de Paquetes
+![ArquitecturaApp-Diagrama de Paquetes](https://user-images.githubusercontent.com/78182559/142505708-40f71ac3-d1fe-478a-88c7-84188902fbfe.png)
+## Modelo de GUI
+![ArquitecturaApp-Modelo de GUI](https://user-images.githubusercontent.com/78182559/142505709-02ee22d9-7401-4e60-8799-0af0c1e3bedd.png)
 # Perfilamiento de aplicación
 Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EcTVDHnruAJFnZgycDti00QBRYUVP88_nni-zaoOvidnBQ?e=rDc1kw
 
