@@ -21,7 +21,7 @@ La aplicación emplea corrutinas en los adaptadores de servicio que consulta en 
 ![image](https://user-images.githubusercontent.com/78182559/144778185-3cc9b058-0f8c-4b51-95cc-59ece3651cd9.png)
 ## Caching de datos
 Se aprovecha el hecho de que los datos en el backend no varían con mucha frecuencia. Se emplea una LruCache para almacenar las consultas a los álbumes más recientes, de tal forma de que si vuelven a ser a consultados por el usuario activo en la aplicación, se extraigan de la cache, incrementando el tiempo de respuesta de la aplicación.
-![image](https://user-images.githubusercontent.com/78182559/144778415-f6f0b143-7df0-4e10-97b8-54eed250a710.png)
+![image](https://user-images.githubusercontent.com/78182559/144778955-2fe73986-6d2b-46ba-be13-9ea225ca86c2.png)
 # Pruebas
 Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EWCp-5BVU-9Ah92XoUuXgL8B01aaLB9ZkUqR1uB1nWL_1A?e=1M2V87
 ## Prueba manual - Accessibility Scanner
