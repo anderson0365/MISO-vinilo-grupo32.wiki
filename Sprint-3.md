@@ -19,7 +19,7 @@ En las pruebas de accesibilidad de la aplicación, se podrá validar como se imp
 ## Corrutinas
 La aplicación emplea corrutinas en los adaptadores de servicio que consulta en API REST. Esto hace que estas operaciones de consulta de datos sean asincrónicas, permitiendo al hilo principal dedicarse a otras tareas mientras llegan los datos.
 ![image](https://user-images.githubusercontent.com/78182559/144778185-3cc9b058-0f8c-4b51-95cc-59ece3651cd9.png)
-## Cachin de datos
+## Caching de datos
 Se aprovecha el hecho de que los datos en el backend no varían con mucha frecuencia. Se emplea una LruCache para almacenar las consultas a los álbumes más recientes, de tal forma de que si vuelven a ser a consultados por el usuario activo en la aplicación, se extraigan de la cache, incrementando el tiempo de respuesta de la aplicación.
 ![image](https://user-images.githubusercontent.com/78182559/144778415-f6f0b143-7df0-4e10-97b8-54eed250a710.png)
 # Pruebas
