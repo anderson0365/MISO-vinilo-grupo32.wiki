@@ -4,6 +4,8 @@ Dado a que solo queda un integrante del equipo, las actividades del tablero kamb
 ![image](https://user-images.githubusercontent.com/78182559/143790120-857ce083-0f0d-493c-9608-3168583af3fa.png)
 
 Durante el Sprint 2 se desarollo la HU03, la cual tenia 2 PHU, por lo que la velocidad se mantiene en 2 PHU.
+# Pruebas
+Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EWCp-5BVU-9Ah92XoUuXgL8B01aaLB9ZkUqR1uB1nWL_1A?e=1M2V87
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
