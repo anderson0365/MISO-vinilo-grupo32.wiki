@@ -8,7 +8,7 @@ Debido a que solo se logro completar  satisfactoriamente una HU de 3 PHU en el S
 # APK de Sprint 2
 El APK de la primera versión (VinilosAPP_v2.apk) de la aplicacion lo podrá encontrar en la ruta https://github.com/anderson0365/MISO-vinilo-grupo32/tree/main/APK/Version2
 # Arquitectura (Actualizada)
-## Diagrama de ontexto
+## Diagrama de Contexto
 ![ArquitecturaApp-Diagrama Contexto](https://user-images.githubusercontent.com/78182559/142505713-7f6ce400-b3ed-415d-9b70-246a4e8533b4.png)
 ## Diagrama de Componentes
 ![ArquitecturaApp-Diagrama Componentes](https://user-images.githubusercontent.com/78182559/142505712-db55d1f2-342e-40d8-a136-f1ef5712b707.png)
