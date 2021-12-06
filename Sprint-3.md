@@ -15,6 +15,11 @@ Como se podra notar en el video, la aplicacion leía incorrectamente los tiempos
 
 ## Prueba manual - Internacionalización
 Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/Ec9Wg4JuKyFPmQyu8__u-UkBDyh1wWAKoa836j0j2IIzYg?e=uUWwHc
+
+## Prueba manual - Rendimiento
+
+Para validar el rendimiento de la aplicación, en cuanto a los recursos que esta consume sobre un dispositivo móvil, se ha empleado el profiler de Android Studio. Podrá acceder al video con el detalle de esta información en la sección de perfilamiento de esta misma página de la wiki. Se puede apreciar que, para ambas historias de usuario desarrollada, la aplicación no presenta fugas de memoria, y solo se presentan picos de CPU normales, en las iteraciones que presenta el usuario con la pantalla, y en los cambios entre las actividades. El comportamiento de la red también es bastante normal.
+
 ## Exploración Aleatoria - Android Monkeys
 Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EUUn93PuyphAuYNM-FwLNG8Bdc2TDN9XOWlwetToBhQi2g?e=yX9zN7
 ## Exploración Sistemática - Android Robo
