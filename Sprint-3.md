@@ -4,6 +4,15 @@ Dado a que solo queda un integrante del equipo, las actividades del tablero kamb
 ![image](https://user-images.githubusercontent.com/78182559/143790120-857ce083-0f0d-493c-9608-3168583af3fa.png)
 
 Durante el Sprint 2 se desarollo la HU03, la cual tenia 2 PHU, por lo que la velocidad se mantiene en 2 PHU.
+# Arquitectura
+<<Pendiente>>
+# Perfilamiento de aplicación
+Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EcTVDHnruAJFnZgycDti00QBRYUVP88_nni-zaoOvidnBQ?e=rDc1kw
+
+En resumen, el comportamiento de la aplicación es bastante normal, en cuanto a consumo de RAM, CPU, Red y Energía. La RAM se mantiene bastante constante, y solo sufre de leves incrementos cuando la interacción del usuario abre una nueva actividad. De forma similar, la CPU y el consumo de energía sufren picos leves cuando el usuario interactúa con la aplicación, y picos más pronunciados cuando se pasa de una actividad a otra. En cuanto a la Red, se logra visualizar que solo sufre picos cuando se consultan datos que la aplicación no posee, debido a la presencia del Cachin.
+# Micro-optimizaciones
+Realmente, la implementación en micro-optizaciones en este Sprint fueron muy pocas. Esto de debe a que durante el desarrollo de las nuevas mejoras se tuvieron en cuenta las mejoras de rendimiento que see habían aplicado en el ejercicio del Sprint anterior. Solo hubo una mejora notoria, en cuanto a la actividad “DetailAlbumView”. Se cambio la implementación del método findViewById() por el objeto “ActivityAlbumDetailBinding”, para mejorar el rendimiento de la aplicación al momento de referenciar gran parte de los elementos del layout.
+![image](https://user-images.githubusercontent.com/78182559/144777249-ab70dc63-c7db-4df5-986d-96afcceeabee.png)
 # Pruebas
 Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EWCp-5BVU-9Ah92XoUuXgL8B01aaLB9ZkUqR1uB1nWL_1A?e=1M2V87
 ## Prueba manual - Accessibility Scanner
