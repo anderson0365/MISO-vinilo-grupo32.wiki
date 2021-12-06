@@ -4,7 +4,7 @@ Dado a que solo queda un integrante del equipo, las actividades del tablero kamb
 ![image](https://user-images.githubusercontent.com/78182559/143790120-857ce083-0f0d-493c-9608-3168583af3fa.png)
 
 Durante el Sprint 2 se desarollo la HU03, la cual tenia 2 PHU, por lo que la velocidad se mantiene en 2 PHU.
-# Arquitectura
+# Arquitectura (actualizada)
 ## Diagrama de Clases
 ![Diagrama Clases](https://user-images.githubusercontent.com/78182559/144789230-d43d1a6d-e395-4569-8bd4-b4ebf2acfadc.png)
 ## Diagrama de Contexto
