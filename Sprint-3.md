@@ -24,6 +24,10 @@ Para esta prueba se puede visualizar como el test no pudo ingresar al detalle de
 
 ## Pruebas e2e con Espresso
 Las pruebas con Espresso encuentra en el codigo fuente de la aplicacion. Para ejecutarlas, se deberá descargar el proyecto y correrlas en Android.
+## Conclusiones de estrategia de pruebas
+
+En general, la mayor parte de esta estrategia de pruebas se basaba en favorecer al criterio de accesibilidad de la aplicación. Gran parte de los cambios presentados por la aplicación en este Sprint fueron para favorecer la accesibilidad. Si se comparan la aplicación del Sprint 2 con esta, se podrá notar como se cambiaron algunos de los colores en los botones y títulos para mejorar el contrate, y también se puede apreciar como se incrementaron el tamaño de algunos botones para mejorar su selección al momento de navegar a través de la aplicación. Las pruebas aleatorias y sistemáticas de exploración, junto con las pruebas e2e, ayudaron en la validación de que las funcionalidades de la aplicación se mantuvieran acorde a lo planteado inicialmente. En general, se considera que las pruebas fueron un éxito. 
+
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
