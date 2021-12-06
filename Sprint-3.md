@@ -6,6 +6,22 @@ Dado a que solo queda un integrante del equipo, las actividades del tablero kamb
 Durante el Sprint 2 se desarollo la HU03, la cual tenia 2 PHU, por lo que la velocidad se mantiene en 2 PHU.
 # Pruebas
 Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EWCp-5BVU-9Ah92XoUuXgL8B01aaLB9ZkUqR1uB1nWL_1A?e=1M2V87
+## Prueba manual - Accessibility Scanner
+Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/Ee664dfWGUpAq8clLXSHjHgBvHobLVzGtzzGGBz6JBlLng?e=J8AOwR
+## Prueba manual - TalkBack
+Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EU4jwo3XkElLjZTlr4pRedkBXV7BpilwTdtt86grovDV0Q?e=1FfmIt
+
+Como se podra notar en el video, la aplicacion leía incorrectamente los tiempos de las caciones. Esto se modificó y la nueva version de la aplicacion despliega estos valores de tiempo en un formato que no causa este problema.
+
+## Prueba manual - Internacionalización
+Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/Ec9Wg4JuKyFPmQyu8__u-UkBDyh1wWAKoa836j0j2IIzYg?e=uUWwHc
+## Exploración Aleatoria - Android Monkeys
+Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_uniandes_edu_co/EUUn93PuyphAuYNM-FwLNG8Bdc2TDN9XOWlwetToBhQi2g?e=yX9zN7
+## Exploración Sistemática - Android Robo
+![Prueba Robo](https://user-images.githubusercontent.com/78182559/144771176-9ada5d36-083c-44ae-b127-d9b61e7a9243.png)
+
+Para esta prubea se puede visualizar como el test no pudo ingresar al detalle del album. Se podría considerar que la heuristica implementada en el algortimo de exploracion no fue muy asertada para la aplicacion.
+
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
@@ -16,3 +32,11 @@ Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/per
 ### Compromisos
 * Estudiar y resolver inquietudes relacionadas con el contenido de la semana.
 * Atender los comentarios de los tutores una vez publiquen la nota y su respectiva retroalimentacion.
+## Reunion de semana 2
+### Participantes
+* Anderson Cáceres Padilla
+### Temas Tratados
+* Atencion a comentarios de retroalimentación.
+* Mejoras de accesibilidad e internacionalización de la aplicación.
+### Compormisos
+* Culminar pendientes de aplicación.
