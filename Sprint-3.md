@@ -20,8 +20,10 @@ Link de video: https://uniandes-my.sharepoint.com/:v:/g/personal/al_caceres_unia
 ## Exploración Sistemática - Android Robo
 ![Prueba Robo](https://user-images.githubusercontent.com/78182559/144771176-9ada5d36-083c-44ae-b127-d9b61e7a9243.png)
 
-Para esta prubea se puede visualizar como el test no pudo ingresar al detalle del album. Se podría considerar que la heuristica implementada en el algortimo de exploracion no fue muy asertada para la aplicacion.
+Para esta prueba se puede visualizar como el test no pudo ingresar al detalle del album. Se podría considerar que la heuristica implementada en el algortimo de exploracion no fue muy asertada para la aplicacion.
 
+## Pruebas e2e con Espresso
+Las pruebas con Espresso encuentra en el codigo fuente de la aplicacion. Para ejecutarlas, se deberá descargar el proyecto y correrlas en Android.
 # Reuniones
 ## Reunion de semana 1
 ### Participantes
