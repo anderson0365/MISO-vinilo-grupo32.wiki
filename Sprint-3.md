@@ -13,6 +13,15 @@ En resumen, el comportamiento de la aplicación es bastante normal, en cuanto a 
 # Micro-optimizaciones
 Realmente, la implementación en micro-optizaciones en este Sprint fueron muy pocas. Esto de debe a que durante el desarrollo de las nuevas mejoras se tuvieron en cuenta las mejoras de rendimiento que see habían aplicado en el ejercicio del Sprint anterior. Solo hubo una mejora notoria, en cuanto a la actividad “DetailAlbumView”. Se cambio la implementación del método findViewById() por el objeto “ActivityAlbumDetailBinding”, para mejorar el rendimiento de la aplicación al momento de referenciar gran parte de los elementos del layout.
 ![image](https://user-images.githubusercontent.com/78182559/144777249-ab70dc63-c7db-4df5-986d-96afcceeabee.png)
+# Buenas practicas de Accesibilidad
+En las pruebas de accesibilidad de la aplicación, se podrá validar como se implementaron las buenas prácticas de accesibilidad. Detalles como los cambios de colores, descripciones de imágenes, y tamaños de botones, fueron colocados a prueba por aplicaciones de Android que permiten validar esto.
+# Buenas practicas para evitar ANRs
+## Corrutinas
+La aplicación emplea corrutinas en los adaptadores de servicio que consulta en API REST. Esto hace que estas operaciones de consulta de datos sean asincrónicas, permitiendo al hilo principal dedicarse a otras tareas mientras llegan los datos.
+![image](https://user-images.githubusercontent.com/78182559/144778185-3cc9b058-0f8c-4b51-95cc-59ece3651cd9.png)
+## Cachin de datos
+Se aprovecha el hecho de que los datos en el backend no varían con mucha frecuencia. Se emplea una LruCache para almacenar las consultas a los álbumes más recientes, de tal forma de que si vuelven a ser a consultados por el usuario activo en la aplicación, se extraigan de la cache, incrementando el tiempo de respuesta de la aplicación.
+![image](https://user-images.githubusercontent.com/78182559/144778415-f6f0b143-7df0-4e10-97b8-54eed250a710.png)
 # Pruebas
 Documento de estrategia de pruebas: https://uniandes-my.sharepoint.com/:w:/g/personal/al_caceres_uniandes_edu_co/EWCp-5BVU-9Ah92XoUuXgL8B01aaLB9ZkUqR1uB1nWL_1A?e=1M2V87
 ## Prueba manual - Accessibility Scanner
